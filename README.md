@@ -28,10 +28,8 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 ## 🏆 Achievements
 
-| | |
-|:--:|:--|
-| 🥇 | **4th Place, Top Coder Python Coding Competition** (university level) |
-| 🎓 | **IT student**, Lincoln University College |
+- 🥇 **4th Place, Top Coder Python Coding Competition** (university level)
+- 🎓 **IT student** at Lincoln University College, Malaysia
 
 ## 🛠️ Tech stack
 
@@ -39,11 +37,11 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,dart,html,css&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,dart,html,css&perline=8" alt="Languages" /><br/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&perline=8" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&perline=8" alt="Frontend" /><br/>
 
 <img src="https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Motion" />
 <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
@@ -54,7 +52,7 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=8" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=8" alt="Backend" /><br/>
 
 <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
@@ -65,15 +63,15 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" alt="Mobile" />
+<img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" alt="Mobile" /><br/>
 
 **Databases & cloud**
 
-<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase&perline=8" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase&perline=8" alt="Databases" /><br/>
 
 **AI & machine learning**
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=8" alt="AI and ML" />
+<img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=8" alt="AI and ML" /><br/>
 
 <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
@@ -81,7 +79,7 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&perline=8" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&perline=8" alt="Tools" /><br/>
 
 </div>
 
