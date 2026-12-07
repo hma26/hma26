@@ -9,7 +9,11 @@
 <br/>
 
 <a href="https://htetmyetaung.com"><img src="https://img.shields.io/badge/Portfolio-htetmyetaung.com-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://facebook.com/htetmyet.aung.26"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.linkedin.com/in/htet-myet-aung-6b6973306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/zyke_exe"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.tiktok.com/@zyke_exe"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://facebook.com/htetmyet.aung.26"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<br/>
 <img src="https://komarev.com/ghpvc/?username=hma26&style=for-the-badge&color=1e3a8a&label=Profile+views" alt="Profile views" />
 
 </div>
@@ -35,62 +39,127 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,dart,html,css&perline=8" alt="Languages" /><br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&perline=8" alt="Frontend" /><br/>
-
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Motion" />
 <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
 <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
 <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white" alt="Recharts" />
 <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" /><br/><br/>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=8" alt="Backend" /><br/>
-
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun" />
 <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
 <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
-<img src="https://img.shields.io/badge/Nodemailer-22B573?style=flat-square&logo=maildotru&logoColor=white" alt="Nodemailer" /><br/><br/>
-
-**Mobile**
-
-<img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" alt="Mobile" /><br/>
-
-**Databases & cloud**
-
-<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase&perline=8" alt="Databases" /><br/>
-
-**AI & machine learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=8" alt="AI and ML" /><br/>
-
+<img src="https://img.shields.io/badge/Nodemailer-22B573?style=flat-square&logo=maildotru&logoColor=white" alt="Nodemailer" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
 <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /><br/><br/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&perline=8" alt="Tools" /><br/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
 
 </div>
 
-## 🚀 What I'm working on
+## 🚀 Featured projects
 
-- Real-time sports and streaming platforms with web, mobile and admin apps
-- AI-assisted tools for content, documents and productivity
-- School and university management systems
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚽ GoalVibe
+Live football scores, fixtures for every league and live match streams. Includes a React website, a Flutter mobile app for Android and iOS, and an admin console. Live updates are pushed over Socket.IO.
+
+<sub>React · Flutter · Express · Socket.IO · MySQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 ZykDio
+A paper-trading exchange with live Binance prices, a server-side matching and risk engine, rewards, ERC-20 checkout and an admin console.
+
+<sub>React · Bun · Express · Sequelize · MySQL · Socket.IO</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 GetWell
+A smart hospital management system with a responsive admin panel and a secure backend for patients, payments and notifications.
+
+<sub>React · Express · Sequelize · MySQL · Stripe · OpenAI</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 AI Video Generator
+Turns text into professional lip-synced videos, with text-to-speech, Wav2Lip lip-sync and auto-generated slides.
+
+<sub>Python · FastAPI · PyTorch · OpenCV</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪪 Lincoln ID Studio
+Custom ID card design, student management, and direct printing to Zebra ZXP Series 3 card printers.
+
+<sub>React · Express · Gemini · Tailwind CSS</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏅 SAICM Society Platform
+A management platform for a university society covering students, sports, registrations, fixtures and standings, news and events.
+
+<sub>React · Node.js · Tailwind CSS</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📺 TogetherTube
+Watch YouTube in sync with someone else, with built-in chat. Create a room and share the invite link to any device.
+
+<sub>React · Socket.IO · Express · Vite</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎧 Spotify API Lab
+A secure backend for a Flutter app. It handles the Spotify OAuth (PKCE) flow and keeps every token server-side.
+
+<sub>Node.js · Express · TypeScript · Flutter</sub>
+
+</td>
+</tr>
+</table>
 
 ## 🤝 Let's connect
 
-Looking for a developer for a web, mobile or AI project? See my work at **[htetmyetaung.com](https://htetmyetaung.com)**.
+Looking for a developer for a web, mobile or AI project? See my work at **[htetmyetaung.com](https://htetmyetaung.com)** or reach me on **[LinkedIn](https://www.linkedin.com/in/htet-myet-aung-6b6973306/)**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
