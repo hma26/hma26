@@ -86,28 +86,10 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 <tr>
 <td width="50%" valign="top">
 
-### ⚽ GoalVibe
-Live football scores, fixtures for every league and live match streams. Includes a React website, a Flutter mobile app for Android and iOS, and an admin console. Live updates are pushed over Socket.IO.
-
-<sub>React · Flutter · Express · Socket.IO · MySQL</sub>
-
-</td>
-<td width="50%" valign="top">
-
 ### 📈 ZykDio
 A paper-trading exchange with live Binance prices, a server-side matching and risk engine, rewards, ERC-20 checkout and an admin console.
 
 <sub>React · Bun · Express · Sequelize · MySQL · Socket.IO</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 GetWell
-A smart hospital management system with a responsive admin panel and a secure backend for patients, payments and notifications.
-
-<sub>React · Express · Sequelize · MySQL · Stripe · OpenAI</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -122,22 +104,12 @@ Turns text into professional lip-synced videos, with text-to-speech, Wav2Lip lip
 <tr>
 <td width="50%" valign="top">
 
-### 🪪 Lincoln ID Studio
-Custom ID card design, student management, and direct printing to Zebra ZXP Series 3 card printers.
-
-<sub>React · Express · Gemini · Tailwind CSS</sub>
-
-</td>
-<td width="50%" valign="top">
-
 ### 🏅 SAICM Society Platform
 A management platform for a university society covering students, sports, registrations, fixtures and standings, news and events.
 
 <sub>React · Node.js · Tailwind CSS</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📺 TogetherTube
@@ -146,7 +118,9 @@ Watch YouTube in sync with someone else, with built-in chat. Create a room and s
 <sub>React · Socket.IO · Express · Vite</sub>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🎧 Spotify API Lab
 A secure backend for a Flutter app. It handles the Spotify OAuth (PKCE) flow and keeps every token server-side.
