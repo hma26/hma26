@@ -22,7 +22,7 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2306B6D4" width="24" height="24" /> About me
 
-I'm a **full-stack developer** and **IT student at Lincoln University College**, Malaysia. I build products end to end, from the database and API to the web and mobile front ends.
+I'm a **full-stack developer** and **IT student at Lincoln University College**, Malaysia. I build products end to end, from the database and API to the web and mobile front ends. I also co-founded **[Capzyke](https://capzyke.tech)**, a web and app development company in Malaysia.
 
 - <img src="https://api.iconify.design/lucide/globe.svg?color=%2306B6D4" width="16" height="16" /> **Web:** React and Next.js front ends on Node.js / Express APIs
 - <img src="https://api.iconify.design/lucide/zap.svg?color=%2306B6D4" width="16" height="16" /> **Real time:** live feeds, chat and watch-together features over Socket.IO, plus HLS video streaming
@@ -104,7 +104,7 @@ Turns text into professional lip-synced videos, with text-to-speech, Wav2Lip lip
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/users.svg?color=%2306B6D4" width="20" height="20" /> SAICM Society Platform
+### <img src="https://api.iconify.design/lucide/users.svg?color=%2306B6D4" width="20" height="20" /> [SAICM Society Platform](https://siacmss.site)
 A management platform for a university society covering students, sports, registrations, fixtures and standings, news and events.
 
 <sub>React · Node.js · Tailwind CSS</sub>
@@ -119,6 +119,24 @@ Listen and meet together, right in the browser. No account, no install, just sha
 - <img src="https://api.iconify.design/lucide/video.svg?color=%2306B6D4" width="16" height="16" /> **Meeting:** face-to-face HD video calls for up to 10 people, with screen sharing
 
 <sub>React · Socket.IO · Express · Vite</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/lucide/phone-call.svg?color=%2306B6D4" width="20" height="20" /> [Tim Calls](https://timcalls.com)
+Set a time and get a phone call exactly when you need it, so important moments are never missed. Reschedule anytime, track every call in one history and manage credits from your profile.
+
+<sub>Next.js · Tailwind CSS · iOS & Android</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/lucide/building-2.svg?color=%2306B6D4" width="20" height="20" /> [Tech Vision Software](https://techvisionsoft.com)
+A company website for a software and IT services firm covering cloud, AI, cybersecurity, and web and app development, with interactive 3D data visualizations.
+
+<sub>HTML · Tailwind CSS · JavaScript · Three.js</sub>
 
 </td>
 </tr>
