@@ -112,8 +112,11 @@ A management platform for a university society covering students, sports, regist
 </td>
 <td width="50%" valign="top">
 
-### 📺 TogetherTube
-Watch YouTube in sync with someone else, with built-in chat. Create a room and share the invite link to any device.
+### 📺 [TogetherTube](https://togethertube.online)
+Listen and meet together, right in the browser. No account, no install, just share a link.
+
+- 🎵 **Song:** listen to YouTube in perfect sync, with frame sync, private rooms and chat
+- 🎥 **Meeting:** face-to-face HD video calls for up to 10 people, with screen sharing
 
 <sub>React · Socket.IO · Express · Vite</sub>
 
