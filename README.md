@@ -116,7 +116,7 @@ A management platform for a university society covering students, sports, regist
 Listen and meet together, right in the browser. No account, no install, just share a link.
 
 - <img src="https://api.iconify.design/lucide/music.svg?color=%2306B6D4" width="16" height="16" /> **Song:** listen to YouTube in perfect sync, with frame sync, private rooms and chat
-- <img src="https://api.iconify.design/lucide/video.svg?color=%2306B6D4" width="16" height="16" /> **Meeting:** face-to-face HD video calls for up to 10 people, with screen sharing
+- <img src="https://api.iconify.design/lucide/video.svg?color=%2306B6D4" width="16" height="16" /> **Meeting:** face-to-face HD video calls for up to 100 people, with screen sharing
 
 <sub>React · Socket.IO · Express · Vite</sub>
 
