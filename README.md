@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Htet%20Myet%20Aung&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Kuala%20Lumpur%2C%20Malaysia&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Htet Myet Aung" />
 
 <a href="https://htetmyetaung.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=620&lines=Full-stack+web+%26+mobile+developer;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Real-time+apps+with+Socket.IO;AI-powered+products+with+Gemini+%26+OpenAI;%F0%9F%8F%86+4th+place+%E2%80%94+Top+Coder+Python+Competition" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=620&lines=Full-stack+web+%26+mobile+developer;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Real-time+apps+with+Socket.IO;AI-powered+products+with+Gemini+%26+OpenAI;4th+place+%E2%80%94+Top+Coder+Python+Competition" alt="Typing intro" />
 </a>
 
 <br/>
@@ -20,22 +20,22 @@
 
 ---
 
-## 👋 About me
+## <img src="https://api.iconify.design/lucide/user.svg?color=%2306B6D4" width="24" height="24" /> About me
 
 I'm a **full-stack developer** and **IT student at Lincoln University College**, Malaysia. I build products end to end, from the database and API to the web and mobile front ends.
 
-- 🌐 **Web:** React and Next.js front ends on Node.js / Express APIs
-- ⚡ **Real time:** live feeds, chat and watch-together features over Socket.IO, plus HLS video streaming
-- 📱 **Mobile:** cross-platform apps with Flutter
-- 🤖 **AI:** products built on Google Gemini and OpenAI, and Python ML pipelines with PyTorch, FastAPI and OpenCV
-- 💳 **Production basics:** JWT auth, Stripe payments, transactional email, security hardening with Helmet
+- <img src="https://api.iconify.design/lucide/globe.svg?color=%2306B6D4" width="16" height="16" /> **Web:** React and Next.js front ends on Node.js / Express APIs
+- <img src="https://api.iconify.design/lucide/zap.svg?color=%2306B6D4" width="16" height="16" /> **Real time:** live feeds, chat and watch-together features over Socket.IO, plus HLS video streaming
+- <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2306B6D4" width="16" height="16" /> **Mobile:** cross-platform apps with Flutter
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%2306B6D4" width="16" height="16" /> **AI:** products built on Google Gemini and OpenAI, and Python ML pipelines with PyTorch, FastAPI and OpenCV
+- <img src="https://api.iconify.design/lucide/shield-check.svg?color=%2306B6D4" width="16" height="16" /> **Production basics:** JWT auth, Stripe payments, transactional email, security hardening with Helmet
 
-## 🏆 Achievements
+## <img src="https://api.iconify.design/lucide/trophy.svg?color=%2306B6D4" width="24" height="24" /> Achievements
 
-- 🥇 **4th Place, Top Coder Python Coding Competition** (university level)
-- 🎓 **IT student** at Lincoln University College, Malaysia
+- <img src="https://api.iconify.design/lucide/medal.svg?color=%2306B6D4" width="16" height="16" /> **4th Place, Top Coder Python Coding Competition** (university level)
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2306B6D4" width="16" height="16" /> **IT student** at Lincoln University College, Malaysia
 
-## 🛠️ Tech stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%2306B6D4" width="24" height="24" /> Tech stack
 
 <div align="center">
 
@@ -80,13 +80,13 @@ I'm a **full-stack developer** and **IT student at Lincoln University College**,
 
 </div>
 
-## 🚀 Featured projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2306B6D4" width="24" height="24" /> Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 ZykDio
+### <img src="https://api.iconify.design/lucide/chart-candlestick.svg?color=%2306B6D4" width="20" height="20" /> ZykDio
 A paper-trading exchange with live Binance prices, a server-side matching and risk engine, rewards, ERC-20 checkout and an admin console.
 
 <sub>React · Bun · Express · Sequelize · MySQL · Socket.IO</sub>
@@ -94,7 +94,7 @@ A paper-trading exchange with live Binance prices, a server-side matching and ri
 </td>
 <td width="50%" valign="top">
 
-### 🎬 AI Video Generator
+### <img src="https://api.iconify.design/lucide/clapperboard.svg?color=%2306B6D4" width="20" height="20" /> AI Video Generator
 Turns text into professional lip-synced videos, with text-to-speech, Wav2Lip lip-sync and auto-generated slides.
 
 <sub>Python · FastAPI · PyTorch · OpenCV</sub>
@@ -104,7 +104,7 @@ Turns text into professional lip-synced videos, with text-to-speech, Wav2Lip lip
 <tr>
 <td width="50%" valign="top">
 
-### 🏅 SAICM Society Platform
+### <img src="https://api.iconify.design/lucide/users.svg?color=%2306B6D4" width="20" height="20" /> SAICM Society Platform
 A management platform for a university society covering students, sports, registrations, fixtures and standings, news and events.
 
 <sub>React · Node.js · Tailwind CSS</sub>
@@ -112,11 +112,11 @@ A management platform for a university society covering students, sports, regist
 </td>
 <td width="50%" valign="top">
 
-### 📺 [TogetherTube](https://togethertube.online)
+### <img src="https://api.iconify.design/lucide/monitor-play.svg?color=%2306B6D4" width="20" height="20" /> [TogetherTube](https://togethertube.online)
 Listen and meet together, right in the browser. No account, no install, just share a link.
 
-- 🎵 **Song:** listen to YouTube in perfect sync, with frame sync, private rooms and chat
-- 🎥 **Meeting:** face-to-face HD video calls for up to 10 people, with screen sharing
+- <img src="https://api.iconify.design/lucide/music.svg?color=%2306B6D4" width="16" height="16" /> **Song:** listen to YouTube in perfect sync, with frame sync, private rooms and chat
+- <img src="https://api.iconify.design/lucide/video.svg?color=%2306B6D4" width="16" height="16" /> **Meeting:** face-to-face HD video calls for up to 10 people, with screen sharing
 
 <sub>React · Socket.IO · Express · Vite</sub>
 
@@ -125,7 +125,7 @@ Listen and meet together, right in the browser. No account, no install, just sha
 <tr>
 <td colspan="2" valign="top">
 
-### 🎧 Spotify API Lab
+### <img src="https://api.iconify.design/lucide/headphones.svg?color=%2306B6D4" width="20" height="20" /> Spotify API Lab
 A secure backend for a Flutter app. It handles the Spotify OAuth (PKCE) flow and keeps every token server-side.
 
 <sub>Node.js · Express · TypeScript · Flutter</sub>
@@ -134,7 +134,7 @@ A secure backend for a Flutter app. It handles the Spotify OAuth (PKCE) flow and
 </tr>
 </table>
 
-## 🤝 Let's connect
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%2306B6D4" width="24" height="24" /> Let's connect
 
 Looking for a developer for a web, mobile or AI project? See my work at **[htetmyetaung.com](https://htetmyetaung.com)** or reach me on **[LinkedIn](https://www.linkedin.com/in/htet-myet-aung-6b6973306/)**.
 
